@@ -5,7 +5,7 @@
 📍 Hyderabad, Telangana, India
 🌐 **Portfolio:** [madhavi-id3.github.io](https://madhavi-id3.github.io)
 
-I'm a QA Automation Engineer who builds test frameworks that are clean, reusable, and easy to maintain. I work with **Selenium WebDriver, TestNG, Cucumber (BDD)** and **RestAssured / Postman** for API testing. I hold a B.Tech in Computer Science (CGPA 8.45) and previously interned in AWS Cloud and DevOps.
+I'm a QA Automation Engineer who builds test frameworks that are clean, reusable, and easy to maintain. I work with **Selenium WebDriver, TestNG, Cucumber (BDD)** and **RestAssured / Postman** for API testing. I hold a B.Tech in Computer Science (CGPA 8.45) and completed a six-month Automation Testing internship (Mar–Sep 2026), where I built Selenium and RestAssured frameworks from scratch.
 
 🔍 **Currently:** Looking for an entry-level QA Automation role.
 🌱 **Currently learning:** Cucumber BDD, Jenkins CI/CD, and Docker for test pipelines.
@@ -16,12 +16,12 @@ I'm a QA Automation Engineer who builds test frameworks that are clean, reusable
 
 | Area | Tools |
 |------|-------|
-| **Test Automation** | Selenium WebDriver, TestNG, Cucumber (BDD), Page Object Model, Data-Driven Testing, Maven, ExtentReports, Apache POI |
+| **Test Automation** | Selenium WebDriver, TestNG, Cucumber (BDD), Page Object Model, Data-Driven Testing, Maven, ExtentReports, Log4j2, Apache POI |
 | **API Testing** | RestAssured, Hamcrest, Postman (Chai assertions), REST APIs, CRUD Validation, Bearer Token Authentication |
-| **Programming** | Java (Core Java, OOP, Collections, Multithreading), JDBC, Python (basics) |
+| **Programming** | Java (Core Java, OOP, Collections, Multithreading), JDBC, Python (basics), JavaScript (ES6) |
 | **Manual Testing** | Test Case Design, Smoke, Sanity, Regression, Functional, Integration, UAT, Exploratory Testing, Defect Life Cycle |
 | **Tools & CI/CD** | JIRA, Git, GitHub, Jenkins, Docker, AWS (EC2, ECS, EKS, CodePipeline, CloudWatch) |
-| **Databases** | Oracle SQL, MySQL |
+| **Databases** | Oracle SQL, MySQL, JDBC database validation |
 | **Methodologies** | SDLC, STLC, Agile, Scrum |
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -39,7 +39,7 @@ I'm a QA Automation Engineer who builds test frameworks that are clean, reusable
 
 ---
 
-## ## 🚀 Featured Projects
+## 🚀 Featured Projects
 
 ### 1. [API + Database Integration Testing Framework](https://github.com/Madhavi-id3/api-database-integration-testing)
 **Tools:** Java 17, RestAssured, TestNG, JDBC, MySQL, Spring Boot, Maven, Postman, Log4j2, ExtentReports
@@ -75,10 +75,13 @@ I'm a QA Automation Engineer who builds test frameworks that are clean, reusable
 
 ## 💼 Experience
 
-**AWS Cloud and DevOps Intern, SipnaTech** *(Jun 2023 – Aug 2023)*
-- Worked with CI/CD pipelines on AWS CodePipeline to understand build, test, and deployment stages.
-- Containerized and deployed Java applications using Docker on AWS ECS and EKS.
-- Monitored application health, metrics, and logs with AWS CloudWatch to spot reliability issues.
+**Automation Testing Intern, High Catch Private Limited (in association with StarAgile)** *(18 Mar 2026 – 18 Sep 2026, completed)*
+- Completed a six-month internship in Automation Testing, building and running automated tests for web applications and REST APIs.
+- Designed Page Object Model frameworks with `BaseTest`, `DriverFactory`, and `ConfigReader` utilities, driven by `config.properties`.
+- Added explicit waits, automatic failure screenshots, and timestamped ExtentReports through a TestNG listener.
+- Implemented data-driven testing with TestNG Data Providers reading Excel through Apache POI.
+- Automated 10 chained API tests with RestAssured and Hamcrest, plus a Postman collection with Chai assertions.
+- Received an internship completion certificate on 18 Sep 2026.
 
 ---
 
@@ -88,7 +91,7 @@ I'm a QA Automation Engineer who builds test frameworks that are clean, reusable
 
 ## 📜 Training & Certifications
 
-- QA Automation Testing Program, StarAgile *(Mar 2026 – Present)*
+- Automation Testing Internship Certificate, High Catch Private Limited with StarAgile *(Completed 18 Sep 2026)*
 - Advanced Java Full Stack Training, Dreams Media Solutions *(Sep 2024 – Mar 2025)*
 - NPTEL: Data Structures and Algorithms using Java *(Silver Medal)*
 
